@@ -1,0 +1,2 @@
+hostname,ip,username,password,device_type,port
+cat8000v,10.10.20.48,developer,C1sco12345,cisco_ios,22
